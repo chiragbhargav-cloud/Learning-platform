@@ -1,0 +1,120 @@
+/* removing Default margin */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* styling body */
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#f4f7fc;
+    color:#333;
+    line-height:1.6;
+}
+/* for homepage */
+#Home-page{
+    width:80%;
+    margin:auto;
+    padding:40px;
+}
+
+/* main heading */
+h1{
+    text-align:center;
+    color:#2c3e50;
+    margin-bottom:20px;
+}
+
+/* sub heading */
+h2{
+    color:#0d6efd;
+    margin-top:20px;
+    margin-bottom:10px;
+}
+/* paragraph */
+p{
+    margin-bottom:15px;
+}
+
+/* course section */
+#courses{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin-top:30px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+/* lists */
+ul{
+    margin-left:30px;
+    margin-bottom:20px;
+}
+
+li{
+    margin:8px 0;
+}
+/* contact section */
+#Contact-info{
+    background:white;
+    margin-top:40px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+/* form */
+form{
+    margin-top:20px;
+}
+
+/* label  */
+label{
+    font-weight:bold;
+}
+
+/* input */
+input,
+textarea{
+
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:20px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+/* buttons */
+button{
+
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+/* button hover */
+button:hover{
+
+    background:#084dbf;
+
+}
+
+/* responsive design  */
+
+@media(max-width:768px){
+
+#Home-page{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+}
